@@ -16,13 +16,12 @@ Ideal para practicar los fundamentos de React: **componentes, estados y renderiz
 
 ---
 
-## 🖼️ Vista previa
+## 🖼️ Vista previa  
 
 | Pantalla principal | Casillas ganadoras |
 |:------------------:|:------------------:|
-| *(Agrega aquí una captura de tu proyecto)* | *(Agrega otra captura si quieres)* |
+| <img src="https://github.com/user-attachments/assets/620413cb-46bf-4334-bda1-648704eb77ab" alt="Pantalla principal" width="400"/> | <img src="https://github.com/user-attachments/assets/f03a2ae1-2d6b-4fc4-a1e3-858d0a298103" alt="Casillas ganadoras" width="400"/> |
 
----
 
 ## 🚀 Instalación y uso
 
